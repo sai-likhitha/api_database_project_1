@@ -1,0 +1,5 @@
+DB_USERNAME = "sai"
+DB_PASSWORD = "SaiPassword123!"
+DB_HOST = "localhost"
+DB_PORT = "3306"
+DB_NAME = "student_db"
